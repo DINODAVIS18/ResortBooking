@@ -1,6 +1,6 @@
 import type { BookingFormData, Booking, ApiResponse } from '../types/booking.types';
 
-const API_BASE_URL = 'http://localhost:5000/api';
+const API_BASE_URL = 'https://resortbooking-2-1p22.onrender.com/api';
 
 export class ApiService {
   private static async handleResponse<T>(response: Response): Promise<ApiResponse<T>> {
